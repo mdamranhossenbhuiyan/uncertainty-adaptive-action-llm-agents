@@ -1,0 +1,6 @@
+search,date,query_log_in_this_folder,queries_or_requests,records_found,works_opened,works_included,read_in_full,read_from_abstract_only,remark
+original corpus,frozen 2026-08-05,no,,"265 de-duplicated records, screened by title and abstract",,161 in the core synthesis,not recorded,not recorded,"The records do not say how many people screened, why 104 were left out, or how many of the 161 were read in full. The ledger was not available, so the three counts could not be re-checked."
+targeted update,2026-10-13,no,,,,19 positioning works,,,This update left no query log.
+logged search 1,2026-11-13,yes,64 queries,,88,68,61,7,"Eligibility rules fixed before the first query. One screener, a single pass."
+logged search 2,2026-11-18,no,80 logged query rows on five platforms,,268,206,10,196,"Same eligibility rules. One screener, a single pass."
+logged search 3,2026-11-19 (the cutoff),no,58 requests to the arXiv interface and four listing pages,"1,044 distinct records; 826 titles read",121,50,10 (in named sections),40,"Same eligibility rules. One screener, a single pass."

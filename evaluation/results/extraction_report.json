@@ -1,0 +1,74 @@
+{
+ "dataset": "changdae/tau2-uq-artifacts",
+ "runs": 556,
+ "aligned_runs": 556,
+ "not_aligned": [],
+ "coverage": {
+  "GPT-4.1/airline": {
+   "runs": 50,
+   "failed": 29,
+   "agent_messages": 518,
+   "agent_messages_with_probabilities": 267,
+   "toolcall_messages": 208,
+   "toolcall_messages_with_probabilities": 7,
+   "action_tokens_with_probabilities": 0,
+   "generated_tokens": 44268,
+   "tokens_with_probabilities": 30715
+  },
+  "GPT-4.1/retail": {
+   "runs": 114,
+   "failed": 56,
+   "agent_messages": 1303,
+   "agent_messages_with_probabilities": 626,
+   "toolcall_messages": 577,
+   "toolcall_messages_with_probabilities": 14,
+   "action_tokens_with_probabilities": 0,
+   "generated_tokens": 92210,
+   "tokens_with_probabilities": 65640
+  },
+  "GPT-4.1/telecom": {
+   "runs": 114,
+   "failed": 55,
+   "agent_messages": 1855,
+   "agent_messages_with_probabilities": 1185,
+   "toolcall_messages": 597,
+   "toolcall_messages_with_probabilities": 41,
+   "action_tokens_with_probabilities": 0,
+   "generated_tokens": 126837,
+   "tokens_with_probabilities": 107238
+  },
+  "Kimi-K2.5/airline": {
+   "runs": 50,
+   "failed": 20,
+   "agent_messages": 462,
+   "agent_messages_with_probabilities": 412,
+   "toolcall_messages": 193,
+   "toolcall_messages_with_probabilities": 193,
+   "action_tokens_with_probabilities": 10805,
+   "generated_tokens": 133820,
+   "tokens_with_probabilities": 133820
+  },
+  "Kimi-K2.5/retail": {
+   "runs": 114,
+   "failed": 63,
+   "agent_messages": 1237,
+   "agent_messages_with_probabilities": 1123,
+   "toolcall_messages": 621,
+   "toolcall_messages_with_probabilities": 621,
+   "action_tokens_with_probabilities": 18165,
+   "generated_tokens": 243860,
+   "tokens_with_probabilities": 243860
+  },
+  "Kimi-K2.5/telecom": {
+   "runs": 114,
+   "failed": 4,
+   "agent_messages": 1681,
+   "agent_messages_with_probabilities": 1567,
+   "toolcall_messages": 482,
+   "toolcall_messages_with_probabilities": 482,
+   "action_tokens_with_probabilities": 14420,
+   "generated_tokens": 432451,
+   "tokens_with_probabilities": 432451
+  }
+ }
+}

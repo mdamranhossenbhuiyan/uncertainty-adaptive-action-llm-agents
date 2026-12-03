@@ -1,0 +1,397 @@
+setting,group,runs,failed,score,class,n_scored,auroc,auroc_lo,auroc_hi,auarc,auarc_lo,auarc_hi,auarc_minus_success_rate,gain_lo,gain_hi
+all runs,all agents and domains,556,227,Sum-NLL,logit,556,0.441,0.395,0.484,0.586,0.531,0.638,-0.006,-0.043,0.028
+all runs,all agents and domains,556,227,Mean-NLL,logit,556,0.625,0.581,0.669,0.698,0.655,0.740,0.106,0.074,0.136
+all runs,all agents and domains,556,227,Max-step-NLL,logit,556,0.640,0.597,0.682,0.704,0.662,0.744,0.112,0.080,0.141
+all runs,all agents and domains,556,227,Last-step-NLL,logit,556,0.546,0.499,0.592,0.597,0.544,0.651,0.006,-0.033,0.042
+all runs,all agents and domains,556,227,Max-token-NLL,logit,556,0.566,0.518,0.614,0.653,0.605,0.701,0.061,0.023,0.095
+all runs,all agents and domains,556,227,Mean-entropy,logit,556,0.615,0.571,0.661,0.688,0.644,0.732,0.097,0.064,0.128
+all runs,all agents and domains,556,227,Text-NLL,logit,556,0.519,0.472,0.566,0.623,0.571,0.671,0.031,-0.007,0.066
+all runs,all agents and domains,556,227,Text-Mean-NLL,logit,556,0.617,0.571,0.662,0.672,0.624,0.718,0.081,0.042,0.117
+all runs,all agents and domains,556,227,Turns,count,556,0.469,0.422,0.516,0.585,0.529,0.637,-0.007,-0.044,0.029
+all runs,all agents and domains,556,227,Tokens,count,556,0.412,0.368,0.455,0.575,0.517,0.628,-0.017,-0.054,0.016
+all runs,all agents and domains,556,227,Tool-calls,count,556,0.548,0.498,0.595,0.640,0.587,0.689,0.048,0.013,0.081
+all runs,all agents and domains,556,227,Tool-errors,count,556,0.508,0.484,0.531,0.596,0.557,0.635,0.004,-0.008,0.016
+all runs,all agents and domains,556,227,Customer-NLL,control,556,0.535,0.487,0.581,0.632,0.579,0.681,0.040,0.002,0.074
+all runs,all agents and domains,556,227,Customer-Mean-NLL,control,556,0.394,0.348,0.439,0.504,0.448,0.562,-0.088,-0.127,-0.047
+all runs,all agents and domains,556,227,Other-agent-failed,control,556,0.572,0.528,0.612,0.636,0.590,0.683,0.045,0.017,0.070
+all runs,all agents and domains,556,227,Domain-only,control,556,0.694,0.654,0.733,0.760,0.727,0.791,0.168,0.143,0.193
+all runs,"GPT-4.1, pooled",278,140,Sum-NLL,logit,278,0.594,0.525,0.661,0.593,0.515,0.666,0.097,0.042,0.145
+all runs,"GPT-4.1, pooled",278,140,Mean-NLL,logit,278,0.527,0.459,0.595,0.519,0.439,0.599,0.022,-0.034,0.080
+all runs,"GPT-4.1, pooled",278,140,Max-step-NLL,logit,278,0.555,0.485,0.624,0.541,0.459,0.623,0.045,-0.013,0.103
+all runs,"GPT-4.1, pooled",278,140,Last-step-NLL,logit,278,0.489,0.425,0.551,0.492,0.414,0.572,-0.004,-0.063,0.046
+all runs,"GPT-4.1, pooled",278,140,Max-token-NLL,logit,278,0.556,0.484,0.623,0.566,0.488,0.641,0.069,0.014,0.119
+all runs,"GPT-4.1, pooled",278,140,Mean-entropy,logit,278,0.515,0.448,0.583,0.507,0.428,0.590,0.011,-0.046,0.069
+all runs,"GPT-4.1, pooled",278,140,Text-NLL,logit,278,0.594,0.525,0.661,0.593,0.515,0.666,0.097,0.042,0.145
+all runs,"GPT-4.1, pooled",278,140,Text-Mean-NLL,logit,278,0.527,0.459,0.595,0.519,0.439,0.599,0.022,-0.034,0.080
+all runs,"GPT-4.1, pooled",278,140,Turns,count,278,0.567,0.498,0.634,0.554,0.472,0.629,0.057,-0.001,0.111
+all runs,"GPT-4.1, pooled",278,140,Tokens,count,278,0.622,0.555,0.688,0.604,0.527,0.675,0.107,0.055,0.157
+all runs,"GPT-4.1, pooled",278,140,Tokens-with-probability,count,278,0.600,0.531,0.668,0.591,0.511,0.666,0.094,0.038,0.145
+all runs,"GPT-4.1, pooled",278,140,Tool-calls,count,278,0.586,0.517,0.647,0.591,0.517,0.665,0.095,0.043,0.140
+all runs,"GPT-4.1, pooled",278,140,Tool-errors,count,278,0.517,0.481,0.553,0.506,0.445,0.567,0.009,-0.010,0.028
+all runs,"GPT-4.1, pooled",278,140,Customer-NLL,control,278,0.614,0.550,0.678,0.599,0.525,0.673,0.103,0.050,0.151
+all runs,"GPT-4.1, pooled",278,140,Customer-Mean-NLL,control,278,0.492,0.425,0.563,0.484,0.403,0.568,-0.012,-0.073,0.045
+all runs,"GPT-4.1, pooled",278,140,Other-agent-failed,control,278,0.588,0.533,0.641,0.549,0.483,0.617,0.052,0.020,0.084
+all runs,"GPT-4.1, pooled",278,140,Domain-only,control,278,0.530,0.466,0.593,0.514,0.440,0.587,0.018,-0.028,0.062
+all runs,"Kimi-K2.5, pooled",278,87,Sum-NLL,logit,278,0.408,0.338,0.475,0.643,0.566,0.713,-0.044,-0.100,0.004
+all runs,"Kimi-K2.5, pooled",278,87,Mean-NLL,logit,278,0.582,0.507,0.651,0.762,0.707,0.814,0.075,0.032,0.113
+all runs,"Kimi-K2.5, pooled",278,87,Max-step-NLL,logit,278,0.615,0.542,0.683,0.771,0.717,0.820,0.084,0.040,0.122
+all runs,"Kimi-K2.5, pooled",278,87,Last-step-NLL,logit,278,0.612,0.542,0.677,0.764,0.701,0.821,0.077,0.031,0.119
+all runs,"Kimi-K2.5, pooled",278,87,Max-token-NLL,logit,278,0.611,0.533,0.681,0.762,0.702,0.816,0.074,0.027,0.117
+all runs,"Kimi-K2.5, pooled",278,87,Mean-entropy,logit,278,0.552,0.477,0.623,0.745,0.687,0.800,0.058,0.015,0.097
+all runs,"Kimi-K2.5, pooled",278,87,Action-NLL,logit,278,0.473,0.409,0.538,0.715,0.657,0.770,0.028,-0.016,0.067
+all runs,"Kimi-K2.5, pooled",278,87,Action-Mean-NLL,logit,278,0.478,0.412,0.545,0.710,0.651,0.770,0.023,-0.023,0.065
+all runs,"Kimi-K2.5, pooled",278,87,Reasoning-NLL,logit,278,0.446,0.370,0.517,0.664,0.590,0.732,-0.023,-0.079,0.024
+all runs,"Kimi-K2.5, pooled",278,87,Reasoning-Mean-NLL,logit,278,0.612,0.543,0.677,0.781,0.730,0.827,0.094,0.056,0.130
+all runs,"Kimi-K2.5, pooled",278,87,Text-NLL,logit,278,0.357,0.293,0.419,0.634,0.557,0.702,-0.053,-0.104,-0.009
+all runs,"Kimi-K2.5, pooled",278,87,Text-Mean-NLL,logit,278,0.547,0.468,0.619,0.711,0.641,0.779,0.024,-0.033,0.077
+all runs,"Kimi-K2.5, pooled",278,87,Turns,count,278,0.326,0.267,0.390,0.607,0.530,0.679,-0.080,-0.130,-0.032
+all runs,"Kimi-K2.5, pooled",278,87,Tokens,count,278,0.362,0.298,0.427,0.616,0.538,0.689,-0.071,-0.122,-0.022
+all runs,"Kimi-K2.5, pooled",278,87,Tool-calls,count,278,0.508,0.434,0.582,0.693,0.623,0.756,0.006,-0.043,0.053
+all runs,"Kimi-K2.5, pooled",278,87,Tool-errors,count,278,0.489,0.461,0.517,0.682,0.634,0.728,-0.005,-0.017,0.008
+all runs,"Kimi-K2.5, pooled",278,87,Customer-NLL,control,278,0.402,0.333,0.467,0.654,0.579,0.721,-0.033,-0.085,0.012
+all runs,"Kimi-K2.5, pooled",278,87,Customer-Mean-NLL,control,278,0.258,0.202,0.316,0.525,0.446,0.603,-0.162,-0.211,-0.110
+all runs,"Kimi-K2.5, pooled",278,87,Other-agent-failed,control,278,0.602,0.539,0.666,0.748,0.689,0.802,0.061,0.023,0.100
+all runs,"Kimi-K2.5, pooled",278,87,Domain-only,control,278,0.791,0.747,0.833,0.867,0.831,0.897,0.180,0.149,0.212
+all runs,GPT-4.1/airline,50,29,Sum-NLL,logit,50,0.586,0.406,0.763,0.541,0.342,0.709,0.121,-0.013,0.228
+all runs,GPT-4.1/airline,50,29,Mean-NLL,logit,50,0.361,0.201,0.529,0.325,0.171,0.521,-0.095,-0.205,0.040
+all runs,GPT-4.1/airline,50,29,Max-step-NLL,logit,50,0.502,0.322,0.671,0.428,0.251,0.627,0.008,-0.112,0.150
+all runs,GPT-4.1/airline,50,29,Last-step-NLL,logit,50,0.573,0.391,0.755,0.562,0.361,0.710,0.142,0.017,0.239
+all runs,GPT-4.1/airline,50,29,Max-token-NLL,logit,50,0.537,0.385,0.708,0.430,0.254,0.625,0.010,-0.103,0.144
+all runs,GPT-4.1/airline,50,29,Mean-entropy,logit,50,0.360,0.199,0.525,0.318,0.164,0.509,-0.102,-0.210,0.028
+all runs,GPT-4.1/airline,50,29,Text-NLL,logit,50,0.586,0.406,0.763,0.541,0.342,0.709,0.121,-0.013,0.228
+all runs,GPT-4.1/airline,50,29,Text-Mean-NLL,logit,50,0.361,0.201,0.529,0.325,0.171,0.521,-0.095,-0.205,0.040
+all runs,GPT-4.1/airline,50,29,Turns,count,50,0.663,0.503,0.810,0.541,0.343,0.724,0.121,-0.004,0.228
+all runs,GPT-4.1/airline,50,29,Tokens,count,50,0.687,0.526,0.826,0.566,0.362,0.737,0.146,0.015,0.249
+all runs,GPT-4.1/airline,50,29,Tokens-with-probability,count,50,0.644,0.470,0.793,0.559,0.355,0.723,0.139,0.007,0.236
+all runs,GPT-4.1/airline,50,29,Tool-calls,count,50,0.790,0.649,0.905,0.628,0.432,0.788,0.208,0.095,0.297
+all runs,GPT-4.1/airline,50,29,Tool-errors,count,50,0.586,0.519,0.661,0.464,0.318,0.608,0.044,0.009,0.084
+all runs,GPT-4.1/airline,50,29,Customer-NLL,control,50,0.627,0.463,0.787,0.548,0.339,0.716,0.128,-0.007,0.231
+all runs,GPT-4.1/airline,50,29,Customer-Mean-NLL,control,50,0.438,0.275,0.620,0.435,0.228,0.609,0.015,-0.130,0.143
+all runs,GPT-4.1/airline,50,29,Other-agent-failed,control,50,0.640,0.508,0.770,0.506,0.339,0.665,0.086,0.005,0.165
+all runs,GPT-4.1/retail,114,56,Sum-NLL,logit,114,0.591,0.483,0.692,0.599,0.474,0.712,0.090,0.006,0.163
+all runs,GPT-4.1/retail,114,56,Mean-NLL,logit,114,0.597,0.496,0.699,0.595,0.473,0.714,0.086,0.001,0.161
+all runs,GPT-4.1/retail,114,56,Max-step-NLL,logit,114,0.565,0.458,0.664,0.587,0.460,0.705,0.078,-0.013,0.153
+all runs,GPT-4.1/retail,114,56,Last-step-NLL,logit,114,0.679,0.580,0.780,0.638,0.521,0.750,0.129,0.047,0.203
+all runs,GPT-4.1/retail,114,56,Max-token-NLL,logit,114,0.530,0.423,0.631,0.573,0.453,0.685,0.065,-0.022,0.136
+all runs,GPT-4.1/retail,114,56,Mean-entropy,logit,114,0.580,0.479,0.684,0.581,0.453,0.701,0.072,-0.015,0.147
+all runs,GPT-4.1/retail,114,56,Text-NLL,logit,114,0.591,0.483,0.692,0.599,0.474,0.712,0.090,0.006,0.163
+all runs,GPT-4.1/retail,114,56,Text-Mean-NLL,logit,114,0.597,0.496,0.699,0.595,0.473,0.714,0.086,0.001,0.161
+all runs,GPT-4.1/retail,114,56,Turns,count,114,0.435,0.324,0.534,0.454,0.330,0.582,-0.055,-0.150,0.029
+all runs,GPT-4.1/retail,114,56,Tokens,count,114,0.524,0.409,0.628,0.530,0.403,0.651,0.021,-0.072,0.100
+all runs,GPT-4.1/retail,114,56,Tokens-with-probability,count,114,0.554,0.442,0.652,0.558,0.431,0.680,0.049,-0.043,0.124
+all runs,GPT-4.1/retail,114,56,Tool-calls,count,114,0.482,0.372,0.587,0.483,0.360,0.605,-0.025,-0.114,0.061
+all runs,GPT-4.1/retail,114,56,Tool-errors,count,114,0.496,0.421,0.570,0.506,0.408,0.612,-0.003,-0.044,0.039
+all runs,GPT-4.1/retail,114,56,Customer-NLL,control,114,0.532,0.425,0.640,0.566,0.447,0.686,0.058,-0.029,0.134
+all runs,GPT-4.1/retail,114,56,Customer-Mean-NLL,control,114,0.469,0.363,0.585,0.470,0.356,0.613,-0.039,-0.120,0.058
+all runs,GPT-4.1/retail,114,56,Other-agent-failed,control,114,0.624,0.536,0.712,0.598,0.490,0.706,0.089,0.026,0.153
+all runs,GPT-4.1/telecom,114,55,Sum-NLL,logit,114,0.639,0.534,0.740,0.675,0.561,0.768,0.157,0.085,0.215
+all runs,GPT-4.1/telecom,114,55,Mean-NLL,logit,114,0.624,0.511,0.721,0.617,0.488,0.730,0.099,0.008,0.176
+all runs,GPT-4.1/telecom,114,55,Max-step-NLL,logit,114,0.681,0.576,0.777,0.676,0.555,0.773,0.158,0.085,0.217
+all runs,GPT-4.1/telecom,114,55,Last-step-NLL,logit,114,0.319,0.208,0.431,0.342,0.242,0.459,-0.176,-0.241,-0.097
+all runs,GPT-4.1/telecom,114,55,Max-token-NLL,logit,114,0.604,0.499,0.707,0.644,0.528,0.740,0.126,0.051,0.189
+all runs,GPT-4.1/telecom,114,55,Mean-entropy,logit,114,0.611,0.496,0.709,0.610,0.479,0.725,0.092,0.001,0.168
+all runs,GPT-4.1/telecom,114,55,Text-NLL,logit,114,0.639,0.534,0.740,0.675,0.561,0.768,0.157,0.085,0.215
+all runs,GPT-4.1/telecom,114,55,Text-Mean-NLL,logit,114,0.624,0.511,0.721,0.617,0.488,0.730,0.099,0.008,0.176
+all runs,GPT-4.1/telecom,114,55,Turns,count,114,0.639,0.538,0.734,0.674,0.559,0.770,0.156,0.088,0.215
+all runs,GPT-4.1/telecom,114,55,Tokens,count,114,0.664,0.561,0.762,0.690,0.580,0.783,0.172,0.102,0.230
+all runs,GPT-4.1/telecom,114,55,Tokens-with-probability,count,114,0.630,0.525,0.732,0.669,0.556,0.765,0.151,0.080,0.210
+all runs,GPT-4.1/telecom,114,55,Tool-calls,count,114,0.605,0.502,0.701,0.638,0.520,0.737,0.121,0.045,0.182
+all runs,GPT-4.1/telecom,114,55,Tool-errors,count,114,0.509,0.500,0.530,0.522,0.428,0.614,0.005,-0.000,0.015
+all runs,GPT-4.1/telecom,114,55,Customer-NLL,control,114,0.758,0.668,0.838,0.713,0.596,0.809,0.195,0.118,0.257
+all runs,GPT-4.1/telecom,114,55,Customer-Mean-NLL,control,114,0.637,0.534,0.733,0.644,0.524,0.748,0.126,0.052,0.192
+all runs,GPT-4.1/telecom,114,55,Other-agent-failed,control,114,0.519,0.487,0.556,0.527,0.431,0.618,0.010,-0.007,0.029
+all runs,Kimi-K2.5/airline,50,20,Sum-NLL,logit,50,0.740,0.584,0.872,0.770,0.607,0.884,0.170,0.065,0.250
+all runs,Kimi-K2.5/airline,50,20,Mean-NLL,logit,50,0.442,0.266,0.609,0.587,0.387,0.756,-0.013,-0.147,0.094
+all runs,Kimi-K2.5/airline,50,20,Max-step-NLL,logit,50,0.548,0.374,0.712,0.625,0.420,0.790,0.025,-0.112,0.136
+all runs,Kimi-K2.5/airline,50,20,Last-step-NLL,logit,50,0.672,0.517,0.815,0.726,0.545,0.869,0.126,0.008,0.229
+all runs,Kimi-K2.5/airline,50,20,Max-token-NLL,logit,50,0.663,0.504,0.813,0.710,0.527,0.855,0.110,-0.013,0.211
+all runs,Kimi-K2.5/airline,50,20,Mean-entropy,logit,50,0.433,0.262,0.597,0.582,0.383,0.752,-0.018,-0.155,0.090
+all runs,Kimi-K2.5/airline,50,20,Action-NLL,logit,50,0.405,0.243,0.560,0.610,0.427,0.767,0.010,-0.119,0.105
+all runs,Kimi-K2.5/airline,50,20,Action-Mean-NLL,logit,50,0.403,0.248,0.567,0.604,0.414,0.765,0.004,-0.123,0.109
+all runs,Kimi-K2.5/airline,50,20,Reasoning-NLL,logit,50,0.757,0.602,0.885,0.772,0.611,0.890,0.172,0.066,0.252
+all runs,Kimi-K2.5/airline,50,20,Reasoning-Mean-NLL,logit,50,0.483,0.313,0.638,0.629,0.430,0.786,0.029,-0.098,0.128
+all runs,Kimi-K2.5/airline,50,20,Text-NLL,logit,50,0.662,0.506,0.800,0.757,0.603,0.866,0.157,0.068,0.229
+all runs,Kimi-K2.5/airline,50,20,Text-Mean-NLL,logit,50,0.380,0.217,0.547,0.469,0.301,0.668,-0.131,-0.233,-0.002
+all runs,Kimi-K2.5/airline,50,20,Turns,count,50,0.677,0.522,0.815,0.710,0.537,0.862,0.110,-0.009,0.218
+all runs,Kimi-K2.5/airline,50,20,Tokens,count,50,0.763,0.616,0.884,0.791,0.648,0.897,0.191,0.098,0.262
+all runs,Kimi-K2.5/airline,50,20,Tool-calls,count,50,0.674,0.523,0.806,0.756,0.604,0.871,0.156,0.064,0.230
+all runs,Kimi-K2.5/airline,50,20,Tool-errors,count,50,0.525,0.500,0.579,0.612,0.469,0.743,0.012,-0.000,0.038
+all runs,Kimi-K2.5/airline,50,20,Customer-NLL,control,50,0.665,0.492,0.812,0.712,0.529,0.854,0.112,-0.021,0.211
+all runs,Kimi-K2.5/airline,50,20,Customer-Mean-NLL,control,50,0.253,0.114,0.404,0.394,0.236,0.594,-0.206,-0.293,-0.077
+all runs,Kimi-K2.5/airline,50,20,Other-agent-failed,control,50,0.642,0.502,0.778,0.700,0.529,0.840,0.100,0.001,0.191
+all runs,Kimi-K2.5/retail,114,63,Sum-NLL,logit,114,0.392,0.285,0.501,0.371,0.254,0.503,-0.076,-0.157,0.015
+all runs,Kimi-K2.5/retail,114,63,Mean-NLL,logit,114,0.478,0.372,0.591,0.391,0.280,0.522,-0.056,-0.130,0.030
+all runs,Kimi-K2.5/retail,114,63,Max-step-NLL,logit,114,0.434,0.331,0.542,0.367,0.256,0.488,-0.080,-0.150,0.005
+all runs,Kimi-K2.5/retail,114,63,Last-step-NLL,logit,114,0.509,0.403,0.614,0.475,0.347,0.592,0.028,-0.067,0.107
+all runs,Kimi-K2.5/retail,114,63,Max-token-NLL,logit,114,0.477,0.366,0.585,0.389,0.275,0.521,-0.058,-0.136,0.027
+all runs,Kimi-K2.5/retail,114,63,Mean-entropy,logit,114,0.462,0.353,0.569,0.386,0.275,0.513,-0.062,-0.139,0.023
+all runs,Kimi-K2.5/retail,114,63,Action-NLL,logit,114,0.311,0.218,0.405,0.312,0.204,0.428,-0.135,-0.211,-0.056
+all runs,Kimi-K2.5/retail,114,63,Action-Mean-NLL,logit,114,0.356,0.257,0.453,0.349,0.232,0.469,-0.099,-0.183,-0.015
+all runs,Kimi-K2.5/retail,114,63,Reasoning-NLL,logit,114,0.388,0.285,0.495,0.370,0.252,0.502,-0.077,-0.160,0.016
+all runs,Kimi-K2.5/retail,114,63,Reasoning-Mean-NLL,logit,114,0.461,0.355,0.572,0.373,0.268,0.502,-0.074,-0.143,0.007
+all runs,Kimi-K2.5/retail,114,63,Text-NLL,logit,114,0.413,0.309,0.523,0.390,0.269,0.522,-0.057,-0.142,0.042
+all runs,Kimi-K2.5/retail,114,63,Text-Mean-NLL,logit,114,0.499,0.394,0.605,0.410,0.299,0.540,-0.038,-0.114,0.049
+all runs,Kimi-K2.5/retail,114,63,Turns,count,114,0.291,0.202,0.392,0.283,0.191,0.393,-0.164,-0.218,-0.094
+all runs,Kimi-K2.5/retail,114,63,Tokens,count,114,0.400,0.292,0.512,0.370,0.257,0.499,-0.077,-0.154,0.014
+all runs,Kimi-K2.5/retail,114,63,Tool-calls,count,114,0.406,0.304,0.510,0.386,0.264,0.510,-0.062,-0.148,0.024
+all runs,Kimi-K2.5/retail,114,63,Tool-errors,count,114,0.425,0.361,0.484,0.408,0.315,0.501,-0.039,-0.073,-0.008
+all runs,Kimi-K2.5/retail,114,63,Customer-NLL,control,114,0.481,0.374,0.595,0.411,0.296,0.538,-0.037,-0.115,0.055
+all runs,Kimi-K2.5/retail,114,63,Customer-Mean-NLL,control,114,0.512,0.402,0.616,0.468,0.335,0.584,0.021,-0.072,0.106
+all runs,Kimi-K2.5/retail,114,63,Other-agent-failed,control,114,0.625,0.534,0.712,0.532,0.422,0.643,0.085,0.023,0.144
+all runs,Kimi-K2.5/telecom,114,4,Sum-NLL,logit,114,0.684,0.133,1.000,0.975,0.926,1.000,0.010,-0.026,0.045
+all runs,Kimi-K2.5/telecom,114,4,Mean-NLL,logit,114,0.636,0.412,0.867,0.982,0.955,0.999,0.017,0.000,0.039
+all runs,Kimi-K2.5/telecom,114,4,Max-step-NLL,logit,114,0.814,0.682,0.945,0.992,0.979,1.000,0.027,0.005,0.055
+all runs,Kimi-K2.5/telecom,114,4,Last-step-NLL,logit,114,0.548,0.197,0.973,0.972,0.930,1.000,0.008,-0.015,0.031
+all runs,Kimi-K2.5/telecom,114,4,Max-token-NLL,logit,114,0.682,0.554,0.803,0.986,0.967,0.998,0.021,0.004,0.045
+all runs,Kimi-K2.5/telecom,114,4,Mean-entropy,logit,114,0.650,0.414,0.882,0.983,0.956,0.999,0.018,0.000,0.039
+all runs,Kimi-K2.5/telecom,114,4,Action-NLL,logit,114,0.607,0.385,0.929,0.980,0.954,0.999,0.015,0.000,0.037
+all runs,Kimi-K2.5/telecom,114,4,Action-Mean-NLL,logit,114,0.580,0.383,0.847,0.979,0.953,0.999,0.014,0.000,0.035
+all runs,Kimi-K2.5/telecom,114,4,Reasoning-NLL,logit,114,0.695,0.163,1.000,0.977,0.933,1.000,0.013,-0.019,0.046
+all runs,Kimi-K2.5/telecom,114,4,Reasoning-Mean-NLL,logit,114,0.586,0.420,0.714,0.980,0.954,0.997,0.015,0.000,0.034
+all runs,Kimi-K2.5/telecom,114,4,Text-NLL,logit,114,0.673,0.117,0.991,0.974,0.921,1.000,0.009,-0.029,0.044
+all runs,Kimi-K2.5/telecom,114,4,Text-Mean-NLL,logit,114,0.627,0.393,0.947,0.981,0.952,1.000,0.016,0.000,0.038
+all runs,Kimi-K2.5/telecom,114,4,Turns,count,114,0.651,0.027,0.979,0.958,0.882,1.000,-0.007,-0.067,0.044
+all runs,Kimi-K2.5/telecom,114,4,Tokens,count,114,0.670,0.072,1.000,0.969,0.906,1.000,0.004,-0.042,0.045
+all runs,Kimi-K2.5/telecom,114,4,Tool-calls,count,114,0.618,0.217,0.938,0.975,0.935,0.999,0.010,-0.015,0.040
+all runs,Kimi-K2.5/telecom,114,4,Tool-errors,count,114,0.486,0.469,0.500,0.964,0.927,0.991,-0.001,-0.003,0.000
+all runs,Kimi-K2.5/telecom,114,4,Customer-NLL,control,114,0.689,0.134,0.982,0.975,0.925,1.000,0.010,-0.027,0.046
+all runs,Kimi-K2.5/telecom,114,4,Customer-Mean-NLL,control,114,0.555,0.429,0.681,0.978,0.952,0.996,0.014,0.000,0.030
+all runs,Kimi-K2.5/telecom,114,4,Other-agent-failed,control,114,0.639,0.299,0.800,0.978,0.943,0.998,0.013,-0.009,0.038
+all runs,"macro, six cells",,,Sum-NLL,logit,6,0.605,0.514,0.679,0.655,,,0.079,0.042,0.108
+all runs,"macro, six cells",,,Mean-NLL,logit,6,0.523,0.460,0.583,0.583,,,0.006,-0.031,0.042
+all runs,"macro, six cells",,,Max-step-NLL,logit,6,0.591,0.533,0.644,0.613,,,0.036,-0.002,0.073
+all runs,"macro, six cells",,,Last-step-NLL,logit,6,0.550,0.474,0.624,0.619,,,0.043,0.005,0.074
+all runs,"macro, six cells",,,Max-token-NLL,logit,6,0.582,0.527,0.636,0.622,,,0.046,0.007,0.081
+all runs,"macro, six cells",,,Mean-entropy,logit,6,0.516,0.452,0.576,0.577,,,0.000,-0.037,0.036
+all runs,"macro, six cells",,,Action-NLL,logit,3,0.441,0.341,0.560,0.634,,,-0.037,-0.084,0.006
+all runs,"macro, six cells",,,Action-Mean-NLL,logit,3,0.446,0.353,0.554,0.644,,,-0.027,-0.077,0.018
+all runs,"macro, six cells",,,Reasoning-NLL,logit,3,0.613,0.448,0.735,0.706,,,0.036,-0.012,0.076
+all runs,"macro, six cells",,,Reasoning-Mean-NLL,logit,3,0.510,0.427,0.590,0.661,,,-0.010,-0.059,0.033
+all runs,"macro, six cells",,,Text-NLL,logit,6,0.594,0.502,0.671,0.656,,,0.079,0.044,0.109
+all runs,"macro, six cells",,,Text-Mean-NLL,logit,6,0.515,0.450,0.578,0.566,,,-0.010,-0.046,0.029
+all runs,"macro, six cells",,,Turns,count,6,0.559,0.471,0.634,0.603,,,0.027,-0.010,0.060
+all runs,"macro, six cells",,,Tokens,count,6,0.618,0.526,0.694,0.653,,,0.076,0.040,0.106
+all runs,"macro, six cells",,,Tokens-with-probability,count,3,0.609,0.534,0.680,0.595,,,0.113,0.054,0.159
+all runs,"macro, six cells",,,Tool-calls,count,6,0.596,0.519,0.669,0.644,,,0.068,0.033,0.098
+all runs,"macro, six cells",,,Tool-errors,count,6,0.505,0.483,0.527,0.579,,,0.003,-0.008,0.015
+all runs,"macro, six cells",,,Customer-NLL,control,6,0.625,0.537,0.693,0.654,,,0.078,0.040,0.109
+all runs,"macro, six cells",,,Customer-Mean-NLL,control,6,0.477,0.423,0.529,0.565,,,-0.012,-0.051,0.024
+all runs,"macro, six cells",,,Other-agent-failed,control,6,0.615,0.552,0.667,0.640,,,0.064,0.036,0.089
+all runs,"macro, cells with at least 10 failed runs",,,Sum-NLL,logit,5,0.590,0.531,0.642,0.591,,,0.092,0.049,0.127
+all runs,"macro, cells with at least 10 failed runs",,,Mean-NLL,logit,5,0.500,0.441,0.558,0.503,,,0.004,-0.040,0.047
+all runs,"macro, cells with at least 10 failed runs",,,Max-step-NLL,logit,5,0.546,0.487,0.607,0.537,,,0.038,-0.008,0.082
+all runs,"macro, cells with at least 10 failed runs",,,Last-step-NLL,logit,5,0.550,0.490,0.608,0.548,,,0.050,0.004,0.087
+all runs,"macro, cells with at least 10 failed runs",,,Max-token-NLL,logit,5,0.562,0.505,0.620,0.549,,,0.051,0.005,0.093
+all runs,"macro, cells with at least 10 failed runs",,,Mean-entropy,logit,5,0.489,0.431,0.548,0.495,,,-0.003,-0.048,0.040
+all runs,"macro, cells with at least 10 failed runs",,,Action-NLL,logit,2,0.358,0.270,0.446,0.461,,,-0.063,-0.135,-0.000
+all runs,"macro, cells with at least 10 failed runs",,,Action-Mean-NLL,logit,2,0.380,0.292,0.475,0.476,,,-0.047,-0.124,0.019
+all runs,"macro, cells with at least 10 failed runs",,,Reasoning-NLL,logit,2,0.572,0.478,0.656,0.571,,,0.047,-0.022,0.106
+all runs,"macro, cells with at least 10 failed runs",,,Reasoning-Mean-NLL,logit,2,0.472,0.376,0.567,0.501,,,-0.023,-0.098,0.042
+all runs,"macro, cells with at least 10 failed runs",,,Text-NLL,logit,5,0.578,0.520,0.632,0.592,,,0.094,0.051,0.129
+all runs,"macro, cells with at least 10 failed runs",,,Text-Mean-NLL,logit,5,0.492,0.433,0.551,0.483,,,-0.015,-0.058,0.032
+all runs,"macro, cells with at least 10 failed runs",,,Turns,count,5,0.541,0.484,0.594,0.532,,,0.033,-0.008,0.072
+all runs,"macro, cells with at least 10 failed runs",,,Tokens,count,5,0.608,0.552,0.658,0.590,,,0.091,0.049,0.126
+all runs,"macro, cells with at least 10 failed runs",,,Tokens-with-probability,count,3,0.609,0.534,0.680,0.595,,,0.113,0.054,0.159
+all runs,"macro, cells with at least 10 failed runs",,,Tool-calls,count,5,0.591,0.538,0.641,0.578,,,0.079,0.038,0.115
+all runs,"macro, cells with at least 10 failed runs",,,Tool-errors,count,5,0.508,0.483,0.534,0.502,,,0.004,-0.010,0.018
+all runs,"macro, cells with at least 10 failed runs",,,Customer-NLL,control,5,0.612,0.555,0.664,0.590,,,0.091,0.047,0.128
+all runs,"macro, cells with at least 10 failed runs",,,Customer-Mean-NLL,control,5,0.462,0.403,0.520,0.482,,,-0.017,-0.064,0.026
+all runs,"macro, cells with at least 10 failed runs",,,Other-agent-failed,control,5,0.610,0.561,0.655,0.573,,,0.074,0.040,0.103
+runs ended at the confirmation removed,all agents and domains,460,133,Sum-NLL,logit,460,0.483,0.433,0.537,0.723,0.666,0.775,0.012,-0.024,0.047
+runs ended at the confirmation removed,all agents and domains,460,133,Mean-NLL,logit,460,0.703,0.652,0.749,0.831,0.794,0.867,0.120,0.090,0.149
+runs ended at the confirmation removed,all agents and domains,460,133,Max-step-NLL,logit,460,0.731,0.681,0.775,0.844,0.809,0.878,0.133,0.103,0.162
+runs ended at the confirmation removed,all agents and domains,460,133,Last-step-NLL,logit,460,0.502,0.435,0.565,0.666,0.606,0.723,-0.045,-0.091,-0.003
+runs ended at the confirmation removed,all agents and domains,460,133,Max-token-NLL,logit,460,0.611,0.555,0.664,0.787,0.741,0.830,0.076,0.042,0.108
+runs ended at the confirmation removed,all agents and domains,460,133,Mean-entropy,logit,460,0.697,0.645,0.746,0.826,0.788,0.863,0.115,0.084,0.144
+runs ended at the confirmation removed,all agents and domains,460,133,Text-NLL,logit,460,0.628,0.574,0.683,0.788,0.738,0.834,0.078,0.043,0.110
+runs ended at the confirmation removed,all agents and domains,460,133,Text-Mean-NLL,logit,460,0.697,0.645,0.746,0.818,0.776,0.859,0.107,0.072,0.139
+runs ended at the confirmation removed,all agents and domains,460,133,Turns,count,460,0.595,0.541,0.650,0.768,0.714,0.817,0.058,0.018,0.091
+runs ended at the confirmation removed,all agents and domains,460,133,Tokens,count,460,0.419,0.373,0.470,0.702,0.646,0.755,-0.009,-0.043,0.023
+runs ended at the confirmation removed,all agents and domains,460,133,Tool-calls,count,460,0.577,0.521,0.638,0.757,0.707,0.805,0.046,0.011,0.081
+runs ended at the confirmation removed,all agents and domains,460,133,Tool-errors,count,460,0.503,0.476,0.531,0.712,0.672,0.751,0.001,-0.010,0.013
+runs ended at the confirmation removed,all agents and domains,460,133,Customer-NLL,control,460,0.656,0.602,0.710,0.803,0.755,0.846,0.092,0.059,0.124
+runs ended at the confirmation removed,all agents and domains,460,133,Customer-Mean-NLL,control,460,0.495,0.435,0.558,0.686,0.627,0.747,-0.025,-0.066,0.019
+runs ended at the confirmation removed,all agents and domains,460,133,Other-agent-failed,control,460,0.517,0.469,0.565,0.720,0.674,0.763,0.009,-0.016,0.033
+runs ended at the confirmation removed,all agents and domains,460,133,Domain-only,control,460,0.729,0.688,0.772,0.854,0.821,0.883,0.143,0.116,0.168
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Sum-NLL,logit,237,0.657,0.589,0.726,0.706,0.627,0.777,0.124,0.067,0.173
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Mean-NLL,logit,237,0.588,0.513,0.659,0.638,0.555,0.716,0.055,-0.006,0.110
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Max-step-NLL,logit,237,0.624,0.554,0.690,0.667,0.587,0.743,0.084,0.027,0.142
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Last-step-NLL,logit,237,0.442,0.366,0.520,0.537,0.451,0.622,-0.045,-0.110,0.010
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Max-token-NLL,logit,237,0.597,0.521,0.667,0.677,0.601,0.748,0.094,0.040,0.143
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Mean-entropy,logit,237,0.581,0.506,0.653,0.628,0.543,0.708,0.046,-0.016,0.101
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Text-NLL,logit,237,0.657,0.589,0.726,0.706,0.627,0.777,0.124,0.067,0.173
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Text-Mean-NLL,logit,237,0.588,0.513,0.659,0.638,0.555,0.716,0.055,-0.006,0.110
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Turns,count,237,0.663,0.594,0.735,0.701,0.623,0.773,0.118,0.060,0.170
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Tokens,count,237,0.681,0.613,0.747,0.720,0.643,0.788,0.138,0.083,0.185
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Tokens-with-probability,count,237,0.653,0.584,0.722,0.701,0.621,0.772,0.118,0.062,0.169
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Tool-calls,count,237,0.589,0.521,0.659,0.667,0.591,0.739,0.085,0.032,0.132
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Tool-errors,count,237,0.507,0.470,0.545,0.586,0.520,0.652,0.004,-0.015,0.023
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Customer-NLL,control,237,0.694,0.626,0.761,0.723,0.647,0.792,0.141,0.088,0.188
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Customer-Mean-NLL,control,237,0.577,0.503,0.654,0.625,0.539,0.708,0.043,-0.021,0.102
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Other-agent-failed,control,237,0.529,0.474,0.585,0.599,0.529,0.666,0.016,-0.015,0.047
+runs ended at the confirmation removed,"GPT-4.1, pooled",237,99,Domain-only,control,237,0.597,0.528,0.666,0.658,0.581,0.734,0.075,0.026,0.124
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Sum-NLL,logit,223,0.553,0.450,0.666,0.867,0.805,0.921,0.019,-0.028,0.060
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Mean-NLL,logit,223,0.595,0.493,0.705,0.889,0.842,0.931,0.041,0.008,0.076
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Max-step-NLL,logit,223,0.692,0.591,0.792,0.910,0.865,0.950,0.063,0.025,0.099
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Last-step-NLL,logit,223,0.635,0.517,0.744,0.881,0.818,0.934,0.034,-0.019,0.079
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Max-token-NLL,logit,223,0.717,0.618,0.806,0.925,0.888,0.957,0.078,0.043,0.112
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Mean-entropy,logit,223,0.566,0.460,0.681,0.879,0.829,0.924,0.032,-0.003,0.067
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Action-NLL,logit,223,0.554,0.459,0.647,0.884,0.839,0.927,0.037,0.003,0.068
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Action-Mean-NLL,logit,223,0.518,0.421,0.614,0.872,0.822,0.919,0.024,-0.012,0.057
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Reasoning-NLL,logit,223,0.600,0.492,0.716,0.880,0.822,0.930,0.032,-0.011,0.073
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Reasoning-Mean-NLL,logit,223,0.634,0.538,0.737,0.906,0.866,0.941,0.058,0.029,0.090
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Text-NLL,logit,223,0.452,0.355,0.557,0.843,0.779,0.899,-0.004,-0.049,0.035
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Text-Mean-NLL,logit,223,0.547,0.435,0.657,0.861,0.799,0.915,0.013,-0.034,0.056
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Turns,count,223,0.426,0.330,0.524,0.825,0.752,0.890,-0.023,-0.071,0.022
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Tokens,count,223,0.491,0.392,0.600,0.854,0.791,0.908,0.006,-0.035,0.044
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Tool-calls,count,223,0.613,0.498,0.722,0.880,0.825,0.931,0.032,-0.009,0.070
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Tool-errors,count,223,0.480,0.452,0.516,0.842,0.795,0.886,-0.005,-0.013,0.004
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Customer-NLL,control,223,0.535,0.430,0.646,0.864,0.801,0.917,0.017,-0.026,0.057
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Customer-Mean-NLL,control,223,0.306,0.215,0.401,0.758,0.676,0.841,-0.090,-0.144,-0.035
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Other-agent-failed,control,223,0.619,0.530,0.700,0.889,0.842,0.930,0.041,0.010,0.072
+runs ended at the confirmation removed,"Kimi-K2.5, pooled",223,34,Domain-only,control,223,0.742,0.665,0.813,0.931,0.895,0.960,0.084,0.052,0.116
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Sum-NLL,logit,42,0.587,0.403,0.762,0.612,0.388,0.779,0.112,-0.029,0.224
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Mean-NLL,logit,42,0.315,0.161,0.475,0.367,0.191,0.567,-0.133,-0.241,0.006
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Max-step-NLL,logit,42,0.488,0.312,0.666,0.486,0.289,0.689,-0.014,-0.141,0.132
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Last-step-NLL,logit,42,0.542,0.341,0.722,0.620,0.404,0.773,0.120,-0.019,0.219
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Max-token-NLL,logit,42,0.501,0.329,0.678,0.475,0.286,0.685,-0.025,-0.148,0.123
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Mean-entropy,logit,42,0.317,0.163,0.484,0.362,0.192,0.562,-0.138,-0.244,-0.003
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Text-NLL,logit,42,0.587,0.403,0.762,0.612,0.388,0.779,0.112,-0.029,0.224
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Text-Mean-NLL,logit,42,0.315,0.161,0.475,0.367,0.191,0.567,-0.133,-0.241,0.006
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Turns,count,42,0.693,0.516,0.847,0.630,0.415,0.805,0.130,-0.013,0.246
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Tokens,count,42,0.700,0.528,0.850,0.649,0.431,0.814,0.149,0.006,0.258
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Tokens-with-probability,count,42,0.661,0.483,0.819,0.643,0.428,0.800,0.143,0.008,0.240
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Tool-calls,count,42,0.793,0.635,0.919,0.697,0.501,0.853,0.197,0.062,0.294
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Tool-errors,count,42,0.595,0.523,0.688,0.549,0.390,0.699,0.049,0.011,0.099
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Customer-NLL,control,42,0.673,0.489,0.829,0.663,0.453,0.813,0.163,0.026,0.256
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Customer-Mean-NLL,control,42,0.415,0.227,0.592,0.520,0.297,0.695,0.020,-0.140,0.138
+runs ended at the confirmation removed,GPT-4.1/airline,42,21,Other-agent-failed,control,42,0.595,0.439,0.736,0.557,0.375,0.726,0.057,-0.035,0.144
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Sum-NLL,logit,81,0.613,0.461,0.749,0.785,0.657,0.887,0.069,-0.020,0.141
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Mean-NLL,logit,81,0.632,0.491,0.766,0.792,0.666,0.896,0.076,-0.012,0.150
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Max-step-NLL,logit,81,0.612,0.469,0.742,0.797,0.685,0.894,0.081,0.002,0.145
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Last-step-NLL,logit,81,0.682,0.532,0.818,0.803,0.677,0.906,0.087,-0.011,0.169
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Max-token-NLL,logit,81,0.594,0.452,0.719,0.795,0.677,0.886,0.079,-0.001,0.143
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Mean-entropy,logit,81,0.606,0.464,0.745,0.779,0.652,0.885,0.063,-0.023,0.138
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Text-NLL,logit,81,0.613,0.461,0.749,0.785,0.657,0.887,0.069,-0.020,0.141
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Text-Mean-NLL,logit,81,0.632,0.491,0.766,0.792,0.666,0.896,0.076,-0.012,0.150
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Turns,count,81,0.591,0.442,0.736,0.770,0.646,0.879,0.054,-0.036,0.129
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Tokens,count,81,0.587,0.437,0.729,0.763,0.633,0.878,0.047,-0.043,0.127
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Tokens-with-probability,count,81,0.565,0.413,0.702,0.752,0.612,0.866,0.036,-0.064,0.120
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Tool-calls,count,81,0.642,0.502,0.779,0.774,0.644,0.893,0.058,-0.037,0.145
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Tool-errors,count,81,0.505,0.408,0.610,0.718,0.605,0.822,0.002,-0.042,0.049
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Customer-NLL,control,81,0.577,0.436,0.711,0.772,0.642,0.877,0.056,-0.035,0.130
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Customer-Mean-NLL,control,81,0.468,0.332,0.607,0.692,0.542,0.830,-0.024,-0.127,0.073
+runs ended at the confirmation removed,GPT-4.1/retail,81,23,Other-agent-failed,control,81,0.632,0.515,0.741,0.790,0.685,0.887,0.074,0.008,0.138
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Sum-NLL,logit,114,0.639,0.541,0.739,0.675,0.569,0.771,0.157,0.092,0.216
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Mean-NLL,logit,114,0.624,0.523,0.723,0.617,0.487,0.734,0.099,0.012,0.175
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Max-step-NLL,logit,114,0.681,0.586,0.776,0.676,0.568,0.773,0.158,0.091,0.217
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Last-step-NLL,logit,114,0.319,0.208,0.432,0.342,0.241,0.460,-0.176,-0.242,-0.100
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Max-token-NLL,logit,114,0.604,0.494,0.712,0.644,0.527,0.749,0.126,0.048,0.192
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Mean-entropy,logit,114,0.611,0.510,0.714,0.610,0.481,0.729,0.092,0.005,0.169
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Text-NLL,logit,114,0.639,0.541,0.739,0.675,0.569,0.771,0.157,0.092,0.216
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Text-Mean-NLL,logit,114,0.624,0.523,0.723,0.617,0.487,0.734,0.099,0.012,0.175
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Turns,count,114,0.639,0.531,0.739,0.674,0.568,0.772,0.156,0.088,0.216
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Tokens,count,114,0.664,0.568,0.759,0.690,0.586,0.784,0.172,0.110,0.228
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Tokens-with-probability,count,114,0.630,0.533,0.731,0.669,0.563,0.766,0.151,0.085,0.211
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Tool-calls,count,114,0.605,0.500,0.709,0.638,0.523,0.743,0.121,0.046,0.190
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Tool-errors,count,114,0.509,0.500,0.530,0.522,0.428,0.614,0.005,-0.000,0.015
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Customer-NLL,control,114,0.758,0.668,0.839,0.713,0.603,0.810,0.195,0.122,0.258
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Customer-Mean-NLL,control,114,0.637,0.535,0.742,0.644,0.527,0.749,0.126,0.051,0.193
+runs ended at the confirmation removed,GPT-4.1/telecom,114,55,Other-agent-failed,control,114,0.519,0.487,0.556,0.527,0.432,0.621,0.010,-0.006,0.028
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Sum-NLL,logit,43,0.772,0.599,0.926,0.848,0.708,0.950,0.150,0.054,0.243
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Mean-NLL,logit,43,0.451,0.256,0.651,0.683,0.482,0.849,-0.015,-0.148,0.096
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Max-step-NLL,logit,43,0.654,0.441,0.842,0.778,0.594,0.915,0.081,-0.053,0.187
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Last-step-NLL,logit,43,0.687,0.483,0.852,0.792,0.605,0.928,0.094,-0.050,0.203
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Max-token-NLL,logit,43,0.687,0.500,0.858,0.802,0.628,0.928,0.105,-0.025,0.211
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Mean-entropy,logit,43,0.436,0.244,0.636,0.674,0.474,0.842,-0.024,-0.156,0.087
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Action-NLL,logit,43,0.438,0.266,0.624,0.717,0.539,0.867,0.020,-0.088,0.115
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Action-Mean-NLL,logit,43,0.405,0.253,0.584,0.704,0.529,0.853,0.007,-0.103,0.102
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Reasoning-NLL,logit,43,0.772,0.593,0.933,0.843,0.697,0.948,0.145,0.046,0.245
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Reasoning-Mean-NLL,logit,43,0.515,0.335,0.700,0.731,0.552,0.881,0.033,-0.089,0.137
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Text-NLL,logit,43,0.728,0.569,0.876,0.848,0.718,0.940,0.150,0.066,0.232
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Text-Mean-NLL,logit,43,0.426,0.231,0.634,0.623,0.427,0.830,-0.074,-0.198,0.067
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Turns,count,43,0.733,0.548,0.904,0.797,0.622,0.942,0.100,-0.033,0.228
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Tokens,count,43,0.792,0.636,0.928,0.868,0.745,0.954,0.171,0.085,0.255
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Tool-calls,count,43,0.738,0.579,0.882,0.857,0.738,0.941,0.159,0.079,0.238
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Tool-errors,count,43,0.538,0.500,0.625,0.714,0.573,0.837,0.016,-0.000,0.052
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Customer-NLL,control,43,0.733,0.543,0.912,0.809,0.635,0.941,0.112,-0.017,0.227
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Customer-Mean-NLL,control,43,0.326,0.159,0.526,0.552,0.367,0.775,-0.145,-0.253,0.002
+runs ended at the confirmation removed,Kimi-K2.5/airline,43,13,Other-agent-failed,control,43,0.651,0.497,0.802,0.789,0.638,0.911,0.092,-0.002,0.183
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Sum-NLL,logit,66,0.529,0.367,0.702,0.748,0.599,0.896,0.006,-0.098,0.112
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Mean-NLL,logit,66,0.531,0.332,0.731,0.694,0.535,0.871,-0.048,-0.156,0.081
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Max-step-NLL,logit,66,0.559,0.370,0.746,0.714,0.560,0.885,-0.028,-0.135,0.105
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Last-step-NLL,logit,66,0.570,0.382,0.740,0.768,0.610,0.888,0.026,-0.081,0.118
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Max-token-NLL,logit,66,0.635,0.466,0.793,0.814,0.680,0.924,0.072,-0.026,0.151
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Mean-entropy,logit,66,0.501,0.301,0.703,0.680,0.521,0.858,-0.062,-0.169,0.066
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Action-NLL,logit,66,0.456,0.296,0.633,0.710,0.549,0.861,-0.032,-0.142,0.075
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Action-Mean-NLL,logit,66,0.449,0.281,0.637,0.713,0.554,0.855,-0.030,-0.138,0.070
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Reasoning-NLL,logit,66,0.538,0.370,0.712,0.745,0.593,0.897,0.002,-0.104,0.112
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Reasoning-Mean-NLL,logit,66,0.545,0.355,0.735,0.697,0.546,0.877,-0.045,-0.152,0.090
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Text-NLL,logit,66,0.477,0.313,0.648,0.721,0.565,0.873,-0.022,-0.127,0.088
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Text-Mean-NLL,logit,66,0.511,0.327,0.703,0.698,0.544,0.866,-0.045,-0.148,0.083
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Turns,count,66,0.402,0.238,0.572,0.709,0.560,0.845,-0.033,-0.132,0.058
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Tokens,count,66,0.515,0.354,0.680,0.757,0.606,0.888,0.014,-0.089,0.108
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Tool-calls,count,66,0.457,0.287,0.631,0.702,0.538,0.852,-0.040,-0.156,0.060
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Tool-errors,count,66,0.398,0.340,0.452,0.700,0.582,0.816,-0.042,-0.073,-0.019
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Customer-NLL,control,66,0.658,0.489,0.810,0.798,0.660,0.923,0.055,-0.051,0.160
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Customer-Mean-NLL,control,66,0.595,0.418,0.763,0.782,0.631,0.905,0.040,-0.069,0.132
+runs ended at the confirmation removed,Kimi-K2.5/retail,66,17,Other-agent-failed,control,66,0.621,0.484,0.749,0.801,0.682,0.903,0.059,-0.007,0.121
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Sum-NLL,logit,114,0.684,0.124,1.000,0.975,0.924,1.000,0.010,-0.026,0.044
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Mean-NLL,logit,114,0.636,0.420,0.876,0.982,0.958,0.999,0.017,0.001,0.040
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Max-step-NLL,logit,114,0.814,0.690,0.956,0.992,0.979,1.000,0.027,0.006,0.056
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Last-step-NLL,logit,114,0.548,0.222,0.982,0.972,0.932,1.000,0.008,-0.013,0.032
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Max-token-NLL,logit,114,0.682,0.554,0.796,0.986,0.968,0.998,0.021,0.004,0.045
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Mean-entropy,logit,114,0.650,0.416,0.885,0.983,0.958,0.999,0.018,0.001,0.041
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Action-NLL,logit,114,0.607,0.380,0.903,0.980,0.953,0.999,0.015,0.000,0.037
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Action-Mean-NLL,logit,114,0.580,0.379,0.832,0.979,0.952,0.999,0.014,0.000,0.035
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Reasoning-NLL,logit,114,0.695,0.150,1.000,0.977,0.933,1.000,0.013,-0.019,0.045
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Reasoning-Mean-NLL,logit,114,0.586,0.429,0.724,0.980,0.955,0.997,0.015,0.001,0.035
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Text-NLL,logit,114,0.673,0.115,0.991,0.974,0.923,1.000,0.009,-0.028,0.042
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Text-Mean-NLL,logit,114,0.627,0.390,0.956,0.981,0.953,1.000,0.016,0.000,0.038
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Turns,count,114,0.651,0.022,0.973,0.958,0.884,1.000,-0.007,-0.068,0.040
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Tokens,count,114,0.670,0.071,1.000,0.969,0.906,1.000,0.004,-0.044,0.042
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Tool-calls,count,114,0.618,0.201,0.941,0.975,0.934,0.999,0.010,-0.015,0.038
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Tool-errors,count,114,0.486,0.469,0.500,0.964,0.927,0.991,-0.001,-0.003,0.000
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Customer-NLL,control,114,0.689,0.124,0.973,0.975,0.925,1.000,0.010,-0.025,0.044
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Customer-Mean-NLL,control,114,0.555,0.423,0.688,0.978,0.952,0.997,0.014,0.001,0.032
+runs ended at the confirmation removed,Kimi-K2.5/telecom,114,4,Other-agent-failed,control,114,0.639,0.279,0.795,0.978,0.942,0.998,0.013,-0.008,0.037
+runs ended at the confirmation removed,"macro, six cells",,,Sum-NLL,logit,6,0.638,0.543,0.719,0.774,,,0.084,0.044,0.119
+runs ended at the confirmation removed,"macro, six cells",,,Mean-NLL,logit,6,0.532,0.463,0.604,0.689,,,-0.001,-0.039,0.041
+runs ended at the confirmation removed,"macro, six cells",,,Max-step-NLL,logit,6,0.635,0.573,0.699,0.741,,,0.051,0.012,0.090
+runs ended at the confirmation removed,"macro, six cells",,,Last-step-NLL,logit,6,0.558,0.475,0.640,0.716,,,0.026,-0.017,0.061
+runs ended at the confirmation removed,"macro, six cells",,,Max-token-NLL,logit,6,0.617,0.554,0.680,0.753,,,0.063,0.025,0.099
+runs ended at the confirmation removed,"macro, six cells",,,Mean-entropy,logit,6,0.520,0.448,0.592,0.681,,,-0.009,-0.047,0.033
+runs ended at the confirmation removed,"macro, six cells",,,Action-NLL,logit,3,0.500,0.384,0.619,0.803,,,0.001,-0.053,0.048
+runs ended at the confirmation removed,"macro, six cells",,,Action-Mean-NLL,logit,3,0.478,0.373,0.589,0.799,,,-0.003,-0.055,0.045
+runs ended at the confirmation removed,"macro, six cells",,,Reasoning-NLL,logit,3,0.668,0.501,0.807,0.855,,,0.053,0.002,0.106
+runs ended at the confirmation removed,"macro, six cells",,,Reasoning-Mean-NLL,logit,3,0.549,0.452,0.652,0.803,,,0.001,-0.051,0.057
+runs ended at the confirmation removed,"macro, six cells",,,Text-NLL,logit,6,0.620,0.524,0.701,0.769,,,0.079,0.040,0.115
+runs ended at the confirmation removed,"macro, six cells",,,Text-Mean-NLL,logit,6,0.523,0.449,0.597,0.680,,,-0.010,-0.048,0.035
+runs ended at the confirmation removed,"macro, six cells",,,Turns,count,6,0.618,0.520,0.701,0.756,,,0.067,0.027,0.106
+runs ended at the confirmation removed,"macro, six cells",,,Tokens,count,6,0.655,0.559,0.738,0.783,,,0.093,0.054,0.126
+runs ended at the confirmation removed,"macro, six cells",,,Tokens-with-probability,count,3,0.619,0.530,0.701,0.688,,,0.110,0.050,0.158
+runs ended at the confirmation removed,"macro, six cells",,,Tool-calls,count,6,0.642,0.562,0.715,0.774,,,0.084,0.047,0.117
+runs ended at the confirmation removed,"macro, six cells",,,Tool-errors,count,6,0.505,0.479,0.534,0.695,,,0.005,-0.007,0.018
+runs ended at the confirmation removed,"macro, six cells",,,Customer-NLL,control,6,0.681,0.583,0.760,0.788,,,0.099,0.058,0.135
+runs ended at the confirmation removed,"macro, six cells",,,Customer-Mean-NLL,control,6,0.499,0.439,0.566,0.695,,,0.005,-0.037,0.047
+runs ended at the confirmation removed,"macro, six cells",,,Other-agent-failed,control,6,0.609,0.543,0.667,0.740,,,0.051,0.023,0.076
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Sum-NLL,logit,5,0.628,0.559,0.696,0.734,,,0.099,0.051,0.140
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Mean-NLL,logit,5,0.511,0.440,0.583,0.631,,,-0.004,-0.050,0.045
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Max-step-NLL,logit,5,0.599,0.527,0.670,0.690,,,0.056,0.009,0.102
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Last-step-NLL,logit,5,0.560,0.484,0.628,0.665,,,0.030,-0.021,0.071
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Max-token-NLL,logit,5,0.604,0.535,0.672,0.706,,,0.071,0.025,0.113
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Mean-entropy,logit,5,0.494,0.424,0.567,0.621,,,-0.014,-0.060,0.036
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Action-NLL,logit,2,0.447,0.323,0.574,0.714,,,-0.006,-0.085,0.065
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Action-Mean-NLL,logit,2,0.427,0.307,0.560,0.708,,,-0.012,-0.091,0.059
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Reasoning-NLL,logit,2,0.655,0.537,0.773,0.794,,,0.074,-0.000,0.151
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Reasoning-Mean-NLL,logit,2,0.530,0.404,0.668,0.714,,,-0.006,-0.082,0.078
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Text-NLL,logit,5,0.609,0.540,0.679,0.728,,,0.093,0.046,0.134
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Text-Mean-NLL,logit,5,0.502,0.430,0.571,0.620,,,-0.015,-0.062,0.038
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Turns,count,5,0.611,0.542,0.679,0.716,,,0.081,0.033,0.126
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Tokens,count,5,0.652,0.587,0.714,0.746,,,0.111,0.064,0.150
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Tokens-with-probability,count,3,0.619,0.530,0.701,0.688,,,0.110,0.050,0.158
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Tool-calls,count,5,0.647,0.582,0.709,0.734,,,0.099,0.055,0.138
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Tool-errors,count,5,0.509,0.478,0.543,0.641,,,0.006,-0.009,0.022
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Customer-NLL,control,5,0.680,0.612,0.748,0.751,,,0.116,0.069,0.159
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Customer-Mean-NLL,control,5,0.488,0.422,0.564,0.638,,,0.003,-0.047,0.054
+runs ended at the confirmation removed,"macro, cells with at least 10 failed runs",,,Other-agent-failed,control,5,0.604,0.547,0.658,0.693,,,0.058,0.025,0.088

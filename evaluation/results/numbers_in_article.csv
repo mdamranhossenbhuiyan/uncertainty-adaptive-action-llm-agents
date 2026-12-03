@@ -1,0 +1,36 @@
+quantity,value in the article,value from results.json,equal
+runs in the dataset,556,556,True
+tasks per agent,278,278,True
+Kimi-K2.5: every generated token and every generated turn carries a probability,True,True,True
+GPT-4.1: share of its generated tokens that carry a probability,77\%,77\%,True
+GPT-4.1: turns without probabilities that call a tool,"1,320","1,320",True
+GPT-4.1: these are exactly its turns that call a tool and hold no text,True,True,True
+both agents: the last assistant turn of every run carries probabilities and calls no tool,True,True,True
+"GPT-4.1: Domain-only AUROC is near chance when its domains are pooled (0.53), interval includes 0.5",True,True,True
+marker 1: share of runs flagged (most tokens),30\%,30\%,True
+marker 1: share of failed runs among them,35\%,35\%,True
+marker 1: share of successful runs among them,25\%,25\%,True
+marker 2: success rate of the half with the fewest tokens,0.62,0.62,True
+marker 2: success rate of all runs of the figure,0.50,0.50,True
+marker 3: success rate of the half with the lowest Mean-NLL,0.50,0.50,True
+"five-cell mean, all runs: paired difference in AUROC, Sum-NLL minus Tokens, with interval","$-$0.02 [$-$0.05, $+$0.01]","$-$0.02 [$-$0.05, $+$0.01]",True
+"five-cell mean AUROC, Mean-NLL, all runs, with interval","0.50 [0.44, 0.56]","0.50 [0.44, 0.56]",True
+"widest distance from a five-cell mean (Sum-NLL, Tokens, Mean-NLL, or the difference above) to an end of its 95% interval (0.059), at most",0.06,0.06,True
+"widest such distance in a single cell (five cells, the six scores of the table, all runs)",0.18,0.18,True
+runs ended at the confirmation,96,96,True
+of them failed,94,94,True
+in each cell that has them they have fewer turns and tokens at the median than the other failed runs,True,True,True
+failed retail runs of Kimi-K2.5 ended at the confirmation,46,46,True
+failed retail runs of Kimi-K2.5,63,63,True
+Kimi-K2.5 retail without them: no interval of the six scores of the table excludes 0.5,True,True,True
+success rate of Kimi-K2.5 in telecom,0.96,0.96,True
+success rate of Kimi-K2.5 in retail,0.45,0.45,True
+telecom runs of Kimi-K2.5 have the most turns and tokens at the median of its three domains,True,True,True
+"Tokens AUROC, Kimi-K2.5 pooled, all runs, with interval","0.36 [0.30, 0.43]","0.36 [0.30, 0.43]",True
+"Tokens AUROC, Kimi-K2.5 pooled, runs ended at the confirmation removed",0.49,0.49,True
+both pooled values lie below the value of each of the three domains,True,True,True
+number of scores at the first state-changing call,Ten,Ten,True
+smallest of their mean AUROCs (target: the run fails; all runs),0.45,0.45,True
+largest of their mean AUROCs,0.57,0.57,True
+every interval of the ten includes 0.5,True,True,True
+the scores of the call's own tokens exist for cells of Kimi-K2.5 only,True,True,True

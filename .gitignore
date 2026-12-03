@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# the downloaded dataset and reruns of the illustrative evaluation
+evaluation/data/
+evaluation/DATA/
+evaluation/rerun/
+DATA/
+rerun/
+*.jsonl
+
+# LaTeX rows written with --tex
+evaluation/tex/
+
+# editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

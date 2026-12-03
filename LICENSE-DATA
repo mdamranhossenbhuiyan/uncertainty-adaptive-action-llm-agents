@@ -1,0 +1,33 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 The authors of the survey
+
+The following parts of this repository are licensed under the Creative Commons
+Attribution 4.0 International License:
+
+  data/         the coded methods, the later studies, the benchmark audit and
+                the other tables, with their data dictionary
+  search/       the search record
+  papers/       the paper list
+  checklist/    the schema checklist
+  protocols/    the research agenda and its protocols
+  evaluation/results/ and evaluation/figures/
+                the result files and figures of the illustrative evaluation
+
+You may share and adapt this material for any purpose, provided that you give
+appropriate credit, provide a link to the license, and indicate if changes
+were made.
+
+The full legal text of the license is at
+https://creativecommons.org/licenses/by/4.0/legalcode
+and a summary is at
+https://creativecommons.org/licenses/by/4.0/
+
+The scripts (scripts/check_counts.py, evaluation/illustrative_eval.py) are
+licensed under the MIT License; see the file LICENSE.
+
+Not covered by either license: the taxonomy figure (figures/taxonomy.png),
+which is reproduced from the article; the dataset changdae/tau2-uq-artifacts,
+which the illustrative evaluation reads and which is not part of this
+repository (MIT License, per its dataset card); and the papers that the
+tables describe.

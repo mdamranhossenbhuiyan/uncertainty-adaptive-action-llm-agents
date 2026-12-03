@@ -1,0 +1,28 @@
+id,title,url,authors,venue,read_level,remark,bibtex_key
+N101,SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents,https://arxiv.org/abs/2611.21541,"Brian T. Weston, Alondra Torres Contreras, Aldair E. Gongora",arXiv:2611.21541 (v1),abstract only,,
+N103,Diagnosing the Stated-Belief-to-Action Gap in LLM Sequential Decision Agents,https://openreview.net/forum?id=SwV66LGUSY,Vincent Marciano Fan,NeurIPS 2026 Workshop Verify-Agents Poster (OpenReview),abstract only,,
+N109,Lengthy Road to Uncertainty: Estimating Confidence of Black-Box Agentic Text-to-SQL,https://openreview.net/forum?id=BTgFfMefpJ,"Marko Hostnik, Erik Koynov, Dmitrii V. Mikhailovskii et al. (5 authors)",NeurIPS 2026 Workshop Verify-Agents Poster (OpenReview),abstract only,,
+N110,Invariant-Aware Harness Enforcement to Protect LLM Agents from Silent API Failures,https://arxiv.org/abs/2611.20595,"Sajib Acharjee Dip, Brian Ouyang, Lala Motlhabi",arXiv:2611.20595 (v1),abstract only,,dip2026invariant
+N113,"When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents",https://openreview.net/forum?id=HLCpv21u07,"Gün Kaynar, Boshen Yan, Carl Kingsford",NeurIPS 2026 Workshop Verify-Agents Poster (OpenReview),abstract only,,
+N115,Learn then Bet: Learning Interpretable Rules for Reliable Agent Intervention,https://arxiv.org/abs/2611.17662,"You-Lin Chen, Xinyi Lisa Chen, Pedro Herrero-Vidal et al. (6 authors)",arXiv:2611.17662 (v1),abstract only,,
+N116,Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination,https://arxiv.org/abs/2611.18514,"Mohamed Aghzal, Mor Geva, Gregory J. Stein et al. (4 authors)",arXiv:2611.18514 (v1),abstract only,,aghzal2026mechanistic
+N117,Causal Decomposition of LLM Agent Failure via Oracle-State Intervention,https://openreview.net/forum?id=YwrRO2qfsr,"Leqi Jia, Muhammad Saadat, Marlin Wong et al. (5 authors)",NeurIPS 2026 Workshop Verify-Agents Poster (OpenReview),abstract only,,
+N120,When Expert Disagreement Hurts: Prestige and Selectivity in LLM Decision Revision,https://arxiv.org/abs/2611.16694,"Yupeng Tang, Mingfeng Lin",arXiv:2611.16694 (v1); arXiv comment: Accepted at NeurIPS 2026,abstract only,,
+N121,Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents,https://arxiv.org/abs/2611.22245,"Hejia Zhang, Zhongming Yu, Yimin Ding et al. (12 authors)",arXiv:2611.22245 (v1),abstract only,,
+N122,"StaleBench: Isolating Stale Retrieval in Agent Memory, and Pricing the Fix",https://arxiv.org/abs/2611.19752,S M Mahbub Murshed,arXiv:2611.19752 (v1); arXiv comment: Accepted to Findings of EACL 2027,abstract only,,
+N124,Surfacing Disagreement Beats Resolving It: A Gated Ablation Study of Provenance-Weighted Memory for Multi-Agent Debate,https://arxiv.org/abs/2611.22461,"Ziaullah Khan, Abdul Rehman Khalid, Shrestha Nischal Lal et al. (6 authors)",arXiv:2611.22461 (v1),abstract only,,
+N127,CascadeClarify: Verifying Clarification Policies through Downstream Violation Reduction,https://openreview.net/forum?id=jD4gYOQfEh,"Jiawen Feng, Chengxiao Dai",NeurIPS 2026 Workshop Verify-Agents Poster (OpenReview),abstract only,,
+N135,Beyond Clumsy Agentic Tool Calling: How Cueing and Spotting Make the Difference,https://arxiv.org/abs/2611.19275,"Xindi Yang, Yan Liu, Jiajun Sun",arXiv:2611.19275 (v1),abstract only,,yang2026clumsy
+N137,Recovery Gone Too Far: Understanding and Repairing Risky Fallback in LLM Agents,https://arxiv.org/abs/2611.19886,"Liwen Wang, Jiangrong Wu, Zongjie Li et al. (6 authors)",arXiv:2611.19886 (v1),abstract only,,
+N141,The Critic Can Hurt: On the Safety of Critics in LLM-Guided AutoML Search,https://arxiv.org/abs/2611.19037,"Gaoyuan Du, Xiaoyang Liu, Rex Zhou et al. (7 authors)",arXiv:2611.19037 (v1); arXiv comment: Accepted at KDD 2027 Research track,abstract only,,du2026critic
+N146,"When Two LLMs Debate, Both Think They'll Win",https://arxiv.org/abs/2505.19184,"Pradyumna Shyama Prasad, Minh Nhat Nguyen",arXiv:2505.19184 (v3),abstract only,,
+N152,"Calibrated Enough to Know, Not Calibrated to Act: Fabricated Evidence Makes LLM Agents Commit to the Unknowable",https://arxiv.org/abs/2608.27167,Pranav Aggarwal,arXiv:2608.27167 (v2),abstract only,,
+N155,Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions,https://arxiv.org/abs/2611.10063,"Carson Rodrigues, Clive Rodrigues, Aravind Reddy G",arXiv:2611.10063 (v1),abstract only,,
+N166,GraphACM: Graph-based Action Consistency Measurement for Uncertainty Quantification in LLM Agents,https://arxiv.org/abs/2610.22031,"Yaxin Ma, Wenbo Zhang, Satya Krishna Pothapragada et al. (4 authors)",arXiv:2610.22031 (v1),abstract only,,
+N231,Is Deep Research Reliable? Misleading Knowledge Induces False Conclusions,https://arxiv.org/abs/2607.20891,"Pengyu Zhu, Lijun Li, Longju Yang et al. (5 authors)",arXiv:2607.20891 (v2),abstract only,,
+NeurIPS26-WS:three-agents-not-three-verifiers,Three Agents Are Not Three Verifiers,https://neurips.cc/virtual/2026/171491,not recorded,,abstract only,,
+arXiv:2505.16113,Tools in the Loop,https://arxiv.org/abs/2505.16113v1,not recorded,,abstract only,The title matches the coded method R07; the match is by title only.,
+arXiv:2506.07962,Correlated Errors in LLMs,https://arxiv.org/abs/2506.07962,not recorded,,abstract only,,
+arXiv:2606.27472,Supersede,https://arxiv.org/abs/2606.27472,not recorded,,abstract only,,
+arXiv:2607.07405,"Reason Less, Verify More",https://arxiv.org/abs/2607.07405v2,not recorded,,abstract only,,reddy2026reasonless
+arXiv:2609.35732,Failure-Transparent Agents,https://arxiv.org/abs/2609.35732v1,not recorded,,abstract only,,

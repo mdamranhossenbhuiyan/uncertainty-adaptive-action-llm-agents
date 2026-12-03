@@ -1,0 +1,5 @@
+# Packages that illustrative_eval.py imports. The stored results were produced with
+# Python 3.13.12, numpy 2.5.5 and matplotlib 3.11.2.
+numpy
+matplotlib         # only for the stage `figures`
+huggingface_hub    # only for the stage `fetch`
