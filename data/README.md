@@ -133,6 +133,27 @@ Source: the sheet of the 87 studies read on 18 November 2026 against written pro
 
 The sensitivity count ("seven or eight such controls in 69") is: 36 action evaluations of the roster plus 33 later ones; four matched random controls in the roster (second reading) plus four later codes, or three if the code that controls no action is set aside. The later codes rest on one reading without a second pass, and for seven of the 33 the field was not extracted.
 
+## `neurips2026_additions.csv`
+
+Source: the reading notes of the check made on 13 December 2026, after the cutoff of 19 November (supplement, record section; `../search/neurips2026_title_screen.csv` holds the 109 titles screened). Twelve works, each read in full: eight NeurIPS 2026 papers with "uncertainty" in the title, and four baselines of SAUCE and UMPIRE that the survey did not hold. The article discusses them where they belong and counts none of them: they are not among the 63 coded methods or the 87 later studies, and no count of the article changes. The reading was made once, by an AI reader.
+
+| Column | Meaning |
+|---|---|
+| `id` | D01 to D12 |
+| `role` | `NeurIPS 2026 paper`, or which paper's baseline the work is |
+| `short_name`, `title`, `authors`, `year`, `venue`, `url`, `bibtex_key` | Identity of the work |
+| `version_read` | The version that was read. All eight NeurIPS papers were read in their arXiv versions; the proceedings versions were not available to an automated request |
+| `read_level` | Always `full text` |
+| `setting`, `interactive_agent` | Models and data; whether the evaluation is on an interactive agent |
+| `source`, `source_is_inferred` | Source of uncertainty in the survey's terms. No paper uses the survey's taxonomy, so every source is the reader's assignment (`yes`) |
+| `family`, `rungs`, `design`, `control` | The codes of the roster (see Codes above), with words where no code fits |
+| `action_triggered_by_signal_executed` | `yes` where an action that the signal triggers was executed against a policy without it |
+| `random_control_matched` | A random policy matched on rate or cost: `no` for all twelve, or `not applicable` |
+| `length_baseline` | A predictor built from length alone, for detection |
+| `headline_result`, `locator` | The numbers the article or its supplement use, with their table or page. AUROC on the scale of 0 to 1 |
+| `limits` | What the design leaves open, and conflicts inside the paper |
+| `article_section`, `supplement_table` | Where the work is discussed |
+
 ## `abstract_only_register.csv`
 
 Source: the register of works that the coding sheets cite from the abstract only. Columns: `id`, `title`, `url`, `authors` (`not recorded` where the register has none), `venue`, `read_level` (always `abstract only`), `remark`, `bibtex_key` (where the work has an entry in the article's reference list). The article does not count these works.
@@ -222,3 +243,4 @@ Where the first coding and the article differ, the article holds. Every differen
 - The re-check of 134 statements (95 supported, 23 narrowed, 2 corrected, 14 not verifiable): the checked statements are not part of these tables.
 - "It agreed on 36 of 40 values": the 40 values are five fields of eight methods. These files carry both readings of the control only, so the script checks the four disagreements and not the 36 agreements.
 - Which three of the 63 methods were added in November: the coding sheet does not mark them.
+- The size of the NeurIPS 2026 list that was searched on 13 December (9,111 accepted main-track titles): the list itself is not copied here; the 109 titles found in it are.

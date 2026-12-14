@@ -30,7 +30,7 @@ It organizes the field into five sources of uncertainty (model, reasoning, tool,
 python scripts/check_counts.py
 ```
 
-The script needs only Python 3. It recomputes each count below, and about a hundred in all, from `data/` and `search/`, prints each with the place where the article states it, and stops with an error if one does not match.
+The script needs only Python 3. It recomputes each count below, and about 120 in all, from `data/` and `search/`, prints each with the place where the article states it, and stops with an error if one does not match.
 
 - The roster has **63 coded methods**. **27** show only an association on finished outputs (26 detection, one localization). **34** execute an action against a baseline, seven of them on every instance. **2** run alternative continuations from one saved state.
 - Of these **36 action evaluations**, **4** compared the signal with a random policy matched on rate or cost (AutoMix, Hybrid LLM, ReDAct, MUR) and **2** with another matched comparator (ProbeCal, SURE-Act). The other 30 use fixed policies, other signals or other methods.
@@ -40,15 +40,17 @@ The script needs only Python 3. It recomputes each count below, and about a hund
 - Adding the 33 later studies coded as executing an action gives **seven or eight** such controls in **69**.
 - Of **14 benchmarks** checked against their evaluator code or data, 13 label final success, 11 can execute and score a changed policy, and 8 let an analyst rebuild a state inside a run and branch from it. None ships a ground-truth label for each step or the outcome of a branch not run.
 
+- **After the cutoff.** A check of the NeurIPS 2026 programme on 13 December 2026 found 109 accepted papers with "uncertain" in the title. Eight were read in full, with four baselines of two of them (SAUCE and UMPIRE). Two of the twelve execute an action that the signal triggers, both against fixed policies only, and none has a matched random control, so **no count above changes**. See [`data/neurips2026_additions.csv`](data/neurips2026_additions.csv) and [`search/neurips2026_title_screen.csv`](search/neurips2026_title_screen.csv).
+
 **Read the limits first.** The 63 methods are a selected roster, so the counts describe this roster and not the literature. One screener made a single pass per search, the coding and both checks used an AI research assistant, the second reading of the control assignments was made by an AI reader and not by a second person, and no second human reader has read the corpus or the control assignments. [`data/README.md`](data/README.md) states the limits in the article's words.
 
 ## Map of the folders
 
 | Path | What it holds |
 |---|---|
-| [`data/`](data/) | The coded tables and their dictionary: the 63 methods with both readings of the control, the 87 later studies, the benchmark audit, the studies behind the figure of families against rungs |
+| [`data/`](data/) | The coded tables and their dictionary: the 63 methods with both readings of the control, the 87 later studies, the benchmark audit, the studies behind the figure of families against rungs, and the twelve works read after the cutoff |
 | [`scripts/check_counts.py`](scripts/check_counts.py) | Recomputes the counts of the article from the tables |
-| [`search/`](search/) | The search record: counts per search, and the logged queries and screened works of the search of 13 November 2026 |
+| [`search/`](search/) | The search record: counts per search, the logged queries and screened works of the search of 13 November 2026, and the title screen of the NeurIPS 2026 programme of 13 December 2026 |
 | [`evaluation/`](evaluation/) | The illustrative evaluation of Section 6.3: script, stored results, figures |
 | [`checklist/schema_checklist.md`](checklist/schema_checklist.md) | The reporting schema of Table 3 as a fill-in checklist |
 | [`protocols/protocols.md`](protocols/protocols.md) | Gaps G1 to G7 and Protocols A to J |

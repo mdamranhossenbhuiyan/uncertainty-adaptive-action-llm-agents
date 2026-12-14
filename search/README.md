@@ -7,6 +7,7 @@ The evidence of the survey comes from three collections that are documented to d
 | `searches.csv` | One row per collection or search: its date and the counts that the article (Section 2.1) and its supplement state |
 | `queries_2026-11-13.csv` | The 64 logged queries of the search of 13 November 2026 |
 | `candidates_2026-11-13.csv` | The 88 works opened in that search, each with the decision and its reason |
+| `neurips2026_title_screen.csv` | The check made after the cutoff, on 13 December 2026: the 109 accepted NeurIPS 2026 papers with "uncertain" in the title, each with its class, what the survey held of it before, and whether it was then read in full |
 
 `python scripts/check_counts.py` recomputes the counts of the search of 13 November from the two log files: 64 queries, 88 works opened, 68 included, 61 of them read in full and 7 from the abstract.
 
@@ -17,6 +18,8 @@ The evidence of the survey comes from three collections that are documented to d
 - **Search of 13 November 2026.** Logged; both files are here.
 - **Searches of 18 and 19 November 2026.** Logged by the project, but their query logs and candidate lists are not in this repository. `searches.csv` gives their counts as the supplement states them.
 
+- **Check of the NeurIPS 2026 programme, 13 December 2026, after the cutoff.** One title search for "uncertain" over the conference's list of 9,111 accepted main-track papers (workshops are not in the list) gave 109 papers; `neurips2026_title_screen.csv` lists them. Eight were read in full, with four baselines of two of them; [`../data/neurips2026_additions.csv`](../data/neurips2026_additions.csv) gives these twelve on the schema. They enter no count of the article.
+
 One screener made a single pass in each search, with no second screener and no agreement check.
 
 ## Columns
@@ -24,6 +27,8 @@ One screener made a single pass in each search, with no second screener and no a
 `queries_2026-11-13.csv`: `n` (number of the query), `date`, `platform` (arXiv, OpenReview, ACL Anthology, DBLP), `kind` (`discovery`, or `known-item lookup` for a query that only opened a record already found), `query`, `results_returned`, `results_screened`, `new_candidates` (identifiers of the works first found by this query), `note`, `url`. Three lookups carry the date 2026-11-14 in the log.
 
 `candidates_2026-11-13.csv`: `id` (search identifier, N01 to N88; the same identifiers appear in `data/later_studies.csv` for the studies read later), `decision` (`include`, `exclude`, `already_cited`), `reason`, `title`, `authors`, `venue_or_arxiv`, `date`, `url`, `found_by_queries` (numbers of the queries that returned it), `read_level` (`full text`, `abstract only`, or not opened).
+
+`neurips2026_title_screen.csv`: `n`, `title`, `neurips_topic` and `decision` (as the conference lists them), `openreview_url`, `class` (by title and abstract: `agent, multi-agent system or action on a signal`, `single-output estimator or its evaluation`, `other field`), `status_before_the_check` (`included on 2026-11-18 from the abstract`, `seen on 2026-11-19, not included`, `in the logs of the original corpus only`, `not seen`), `survey_id` (identifier in the search of 18 November, where one exists), `read_in_full_december_2026` (`yes` or `no`), `bibtex_key` (for the papers read in full).
 
 `searches.csv`: `search`, `date`, `query_log_in_this_folder`, `queries_or_requests`, `records_found`, `works_opened`, `works_included`, `read_in_full`, `read_from_abstract_only`, `remark`.
 

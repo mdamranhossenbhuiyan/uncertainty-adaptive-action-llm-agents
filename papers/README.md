@@ -259,3 +259,49 @@ This is the list of the figure, not the full reference list of the article. The 
   - Robots that ask for help: Uncertainty alignment for large language model planners (2023). <https://proceedings.mlr.press/v229/ren23a.html>
 - *escalation counted, not executed*
   - From Debate to Decision: Conformal Social Choice for Safe Multi-Agent Deliberation (2026). <https://arxiv.org/abs/2604.07667>
+
+## Read after the cutoff: NeurIPS 2026 and the baselines of two of its papers
+
+These works were read in full on 13 and 14 December 2026, after the cutoff of the article's searches. They are not in the taxonomy figure. Each is listed under the part of the taxonomy where the article or its supplement discusses it; [`../data/neurips2026_additions.csv`](../data/neurips2026_additions.csv) gives them on the schema.
+
+### Delegation: scores for a whole multi-agent run
+
+- *agreement over rounds, with token entropy*
+  - Sequential Probabilistic Uncertainty Estimation for Parallel Multi-Agent Reasoning Systems (SAUCE; 2026). <https://arxiv.org/abs/2610.08901>
+- *token log-probability over agents and rounds*
+  - UMAS: System-Level Uncertainty Quantification for Multi-Agent LLM Systems (2026). <https://arxiv.org/abs/2610.33013>
+- *disagreement and changes of answer in a debate*
+  - The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization (UDPO; 2026). <https://proceedings.mlr.press/v306/tang26n.html>
+
+### Sampling, logit and hidden state: single-turn scores with images, audio or video
+
+- *spread of sampled answers, adjusted by their probabilities*
+  - UMPIRE: Uncertainty Quantification for Multimodal Large Language Models with Incoherence-adjusted Semantic Volume (2026). <https://arxiv.org/abs/2602.24195>
+- *consistency under rephrased questions*
+  - Consistency and Uncertainty: Identifying Unreliable Responses From Black-Box Vision-Language Models for Selective Visual Question Answering (2024). <https://arxiv.org/abs/2404.10193>
+- *token scores and a supervised probe on vision-language models*
+  - Reference-free Hallucination Detection for Large Vision-Language Models (2024). <https://aclanthology.org/2024.findings-emnlp.262/>
+- *length-normalized entropy (ensembles for translation and speech, no language model)*
+  - Uncertainty Estimation in Autoregressive Structured Prediction (2021). <https://arxiv.org/abs/2002.07650>
+
+### How the families compare
+
+- *27 scores on single-step GUI grounding, across models and interfaces*
+  - Argus: A Cross-Regime Study of Uncertainty Quantification Transferability in Single-Step GUI Grounding (2026). <https://arxiv.org/abs/2606.25760>
+
+### 5 Tool-use control, critique
+
+- *a critic that blocks a call before it runs*
+  - Actionable Hallucination Detection: Translating Latent Uncertainty into Agentic Critique (Latent Critic; 2026). <https://arxiv.org/abs/2608.10430>
+
+### 7 Cascading and routing
+
+- *an uncertainty token that calls expert agents*
+  - Learning When to Collaborate: Selective Multi-Agent Medical Reasoning via Uncertainty-Aware Routing (SMART-Med; 2026). <https://arxiv.org/abs/2610.33544>
+- *routing and abstention by reducible and irreducible loss (classifiers, not language models)*
+  - Flexible Routing via Uncertainty Decomposition (2026). <https://arxiv.org/abs/2605.07805>
+
+### Evaluation
+
+- *a proper score for per-step forecasts of success*
+  - Proper Scoring Rules for Agentic Uncertainty Quantification (2026). <https://arxiv.org/abs/2605.24756>
