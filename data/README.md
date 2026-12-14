@@ -135,20 +135,20 @@ The sensitivity count ("seven or eight such controls in 69") is: 36 action evalu
 
 ## `neurips2026_additions.csv`
 
-Source: the reading notes of the check made on 13 December 2026, after the cutoff of 19 November (supplement, record section; `../search/neurips2026_title_screen.csv` holds the 109 titles screened). Twelve works, each read in full: eight NeurIPS 2026 papers with "uncertainty" in the title, and four baselines of SAUCE and UMPIRE that the survey did not hold. The article discusses them where they belong and counts none of them: they are not among the 63 coded methods or the 87 later studies, and no count of the article changes. The reading was made once, by an AI reader.
+Source: the reading notes of the check made on 13 and 14 December 2026, after the cutoff of 19 November (supplement, record section; `../search/neurips2026_title_screen.csv` holds the 109 titles screened). Sixteen works, each read in full: twelve NeurIPS 2026 papers with "uncertainty" in the title (D01 to D08 read on 13 December, D13 to D16 on 14 December), and four baselines of SAUCE and UMPIRE that the survey did not hold (D09 to D12). The four papers of the second round are not language agents that call tools: two robot systems, an explorer of desktop applications and a single model that answers questions. The article discusses them where they belong and counts none of them: they are not among the 63 coded methods or the 87 later studies, and no count of the article changes. The reading was made once, by an AI reader.
 
 | Column | Meaning |
 |---|---|
-| `id` | D01 to D12 |
+| `id` | D01 to D16 |
 | `role` | `NeurIPS 2026 paper`, or which paper's baseline the work is |
 | `short_name`, `title`, `authors`, `year`, `venue`, `url`, `bibtex_key` | Identity of the work |
-| `version_read` | The version that was read. All eight NeurIPS papers were read in their arXiv versions; the proceedings versions were not available to an automated request |
+| `version_read` | The version that was read. All twelve NeurIPS papers were read in their arXiv versions; the proceedings versions were not available to an automated request |
 | `read_level` | Always `full text` |
-| `setting`, `interactive_agent` | Models and data; whether the evaluation is on an interactive agent |
+| `setting`, `interactive_agent` | Models and data; whether the evaluation is on an interactive language agent (`no language agent` where another kind of system acts in an environment) |
 | `source`, `source_is_inferred` | Source of uncertainty in the survey's terms. No paper uses the survey's taxonomy, so every source is the reader's assignment (`yes`) |
 | `family`, `rungs`, `design`, `control` | The codes of the roster (see Codes above), with words where no code fits |
 | `action_triggered_by_signal_executed` | `yes` where an action that the signal triggers was executed against a policy without it |
-| `random_control_matched` | A random policy matched on rate or cost: `no` for all twelve, or `not applicable` |
+| `random_control_matched` | A random policy matched on rate or cost: `no`, `not applicable`, or, for one work (D13), `stated by the authors`, where the paper says the random arm had the same budget and reports no count per arm |
 | `length_baseline` | A predictor built from length alone, for detection |
 | `headline_result`, `locator` | The numbers the article or its supplement use, with their table or page. AUROC on the scale of 0 to 1 |
 | `limits` | What the design leaves open, and conflicts inside the paper |

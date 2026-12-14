@@ -18,7 +18,7 @@ The evidence of the survey comes from three collections that are documented to d
 - **Search of 13 November 2026.** Logged; both files are here.
 - **Searches of 18 and 19 November 2026.** Logged by the project, but their query logs and candidate lists are not in this repository. `searches.csv` gives their counts as the supplement states them.
 
-- **Check of the NeurIPS 2026 programme, 13 December 2026, after the cutoff.** One title search for "uncertain" over the conference's list of 9,111 accepted main-track papers (workshops are not in the list) gave 109 papers; `neurips2026_title_screen.csv` lists them. Eight were read in full, with four baselines of two of them; [`../data/neurips2026_additions.csv`](../data/neurips2026_additions.csv) gives these twelve on the schema. They enter no count of the article.
+- **Check of the NeurIPS 2026 programme, 13 December 2026, after the cutoff.** One title search for "uncertain" over the conference's list of 9,111 accepted main-track papers (workshops are not in the list) gave 109 papers; `neurips2026_title_screen.csv` lists them. Twelve were read in full, eight on 13 December and four on 14 December, with four baselines of two of them; [`../data/neurips2026_additions.csv`](../data/neurips2026_additions.csv) gives these sixteen on the schema. Of the 12 papers on agents or actions, one was not read because it has no arXiv version. They enter no count of the article.
 
 One screener made a single pass in each search, with no second screener and no agreement check.
 

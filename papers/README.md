@@ -264,6 +264,11 @@ This is the list of the figure, not the full reference list of the article. The 
 
 These works were read in full on 13 and 14 December 2026, after the cutoff of the article's searches. They are not in the taxonomy figure. Each is listed under the part of the taxonomy where the article or its supplement discusses it; [`../data/neurips2026_additions.csv`](../data/neurips2026_additions.csv) gives them on the schema.
 
+### Environment: a hidden state behind the screen
+
+- *spread of what follows the same action from screens that look alike (an explorer of desktop applications, no language model in the loop)*
+  - ScreenSearch: Uncertainty-Aware OS Exploration (2026). <https://arxiv.org/abs/2605.16024>
+
 ### Delegation: scores for a whole multi-agent run
 
 - *agreement over rounds, with token entropy*
@@ -272,6 +277,16 @@ These works were read in full on 13 and 14 December 2026, after the cutoff of th
   - UMAS: System-Level Uncertainty Quantification for Multi-Agent LLM Systems (2026). <https://arxiv.org/abs/2610.33013>
 - *disagreement and changes of answer in a debate*
   - The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization (UDPO; 2026). <https://proceedings.mlr.press/v306/tang26n.html>
+
+### Memory, a carrier
+
+- *a score on each entry of a robot's memory, used to choose the entries to caption again*
+  - Remember with Confidence: Uncertainty Quantification for Spatio-temporal Memory with Probabilistic Guarantees (UQ-DAAAM; 2026). <https://arxiv.org/abs/2606.08277>
+
+### Logit, hidden state: a score used as a direction
+
+- *a step along the gradient of a confidence score at every decoding step, with no trigger (a single model, no agent)*
+  - Alleviating Hallucination in Reasoning Tasks with Training-Free Uncertainty-Guided Steering (USteer; 2026). <https://arxiv.org/abs/2609.38962>
 
 ### Sampling, logit and hidden state: single-turn scores with images, audio or video
 
@@ -300,6 +315,8 @@ These works were read in full on 13 and 14 December 2026, after the cutoff of th
   - Learning When to Collaborate: Selective Multi-Agent Medical Reasoning via Uncertainty-Aware Routing (SMART-Med; 2026). <https://arxiv.org/abs/2610.33544>
 - *routing and abstention by reducible and irreducible loss (classifiers, not language models)*
   - Flexible Routing via Uncertainty Decomposition (2026). <https://arxiv.org/abs/2605.07805>
+- *a trigger for the slow model of a two-model robot policy (no language agent)*
+  - Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA (TUD; 2026). <https://arxiv.org/abs/2610.05025>
 
 ### Evaluation
 

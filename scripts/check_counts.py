@@ -320,7 +320,7 @@ check("supplement, record", "... read from the abstract", len([r for r in inc if
 # =========================================================================== the check after the cutoff (NeurIPS 2026)
 NS = read("search/neurips2026_title_screen.csv")
 NA = read("data/neurips2026_additions.csv")
-head("The check of the NeurIPS 2026 programme, 13 December 2026, after the cutoff (search/, data/)")
+head("The check of the NeurIPS 2026 programme, 13 and 14 December 2026, after the cutoff (search/, data/)")
 AG, SO = "agent, multi-agent system or action on a signal", "single-output estimator or its evaluation"
 check("supplement, record", "accepted papers with 'uncertain' in the title", len(NS), 109)
 check("supplement, record", "... included on 18 November from the abstract",
@@ -334,22 +334,30 @@ check("supplement, record", "... on an agent, a multi-agent system or an action 
 check("supplement, record", "... on a single-output estimator or its evaluation", len([r for r in NS if r["class"] == SO]), 20)
 check("supplement, record", "... in other fields", len([r for r in NS if r["class"] == "other field"]), 77)
 full = [r for r in NS if r["read_in_full_december_2026"] == "yes"]
-check("Section 2.1; supplement, record", "read in full after the cutoff", len(full), 8)
+check("Section 2.1; supplement, record", "read in full after the cutoff", len(full), 12)
 check("Section 2.1", "... held until then from the abstract",
       len([r for r in full if r["status_before_the_check"].startswith("included on 2026-11-18")]), 4)
-check("supplement, record", "... of the 12 on agents or actions", len([r for r in full if r["class"] == AG]), 7)
+check("supplement, record", "... of the 12 on agents or actions", len([r for r in full if r["class"] == AG]), 11)
 check("supplement, record", "... of the 20 on single-output estimators", len([r for r in full if r["class"] == SO]), 1)
-check("supplement, record", "of the 12, not read", len([r for r in NS if r["class"] == AG and r["read_in_full_december_2026"] == "no"]), 5)
+check("supplement, record", "of the 12, not read (no arXiv version)", len([r for r in NS if r["class"] == AG and r["read_in_full_december_2026"] == "no"]), 1)
 papers = [r for r in NA if r["role"] == "NeurIPS 2026 paper"]
-check("Section 2.1; supplement, record", "rows of the additions table that are NeurIPS 2026 papers", len(papers), 8)
+check("Section 2.1; supplement, record", "rows of the additions table that are NeurIPS 2026 papers", len(papers), 12)
+check("supplement, record", "... read on 13 December (supplement tables of the first round)", len([r for r in papers if r["supplement_table"] != "S31"]), 8)
+check("supplement, record", "... read on 14 December (supplement table of the second round)", len([r for r in papers if r["supplement_table"] == "S31"]), 4)
 check("supplement, record", "... each with its row in the title screen",
-      len(set(r["bibtex_key"] for r in papers) & set(r["bibtex_key"] for r in full)), 8)
+      len(set(r["bibtex_key"] for r in papers) & set(r["bibtex_key"] for r in full)), 12)
 check("Section 2.1; supplement, record", "baselines of SAUCE and UMPIRE added", len(NA) - len(papers), 4)
-check("supplement, record", "additions read in full", len([r for r in NA if r["read_level"] == "full text"]), 12)
+check("supplement, record", "additions read in full", len([r for r in NA if r["read_level"] == "full text"]), 16)
 trig = [r for r in NA if r["design"].split("; ")[-1] == "At" or r["design"] == "At"]
-check("supplement, record", "additions that execute an action triggered by the signal on a language model", len(trig), 2,
+check("supplement, record", "additions that execute an action triggered by the signal", len(trig), 4,
       [r["id"] for r in trig])
-check("supplement, record", "additions with a matched random control", len([r for r in NA if r["random_control_matched"] == "yes"]), 0)
+check("supplement, record", "... in the first round, both against fixed policies only",
+      len([r for r in trig if r["supplement_table"] != "S31"]), 2)
+check("supplement, record", "... in the second round, neither a language agent with tools",
+      len([r for r in trig if r["supplement_table"] == "S31" and r["interactive_agent"] != "yes"]), 2)
+check("supplement, record", "additions with a matched random control that can be verified", len([r for r in NA if r["random_control_matched"] == "yes"]), 0)
+check("Section 3.7; supplement, record", "additions whose authors state a random arm at the same budget",
+      len([r for r in NA if r["random_control_matched"].startswith("stated by the authors")]), 1)
 
 # =========================================================================== summary
 bad = [t for ok, t in RESULTS if not ok]
